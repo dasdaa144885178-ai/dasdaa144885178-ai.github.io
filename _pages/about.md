@@ -33,7 +33,9 @@ Topics covered: Abelian varieties with complex multiplication, Tate's isogeny th
 
 ![Non-projective](https://dasdaa144885178-ai.github.io/images/NonProj.png)
 <div align="center">
-[*Non-projective complete toric variety*](https://www.math.kyoto-u.ac.jp/~fujino/toric-projectivity09.pdf)
+  <a href="https://www.math.kyoto-u.ac.jp/~fujino/toric-projectivity09.pdf">
+    <i>Non-projective complete toric variety</i>
+  </a>
 </div>
 
 ## **Contact**
